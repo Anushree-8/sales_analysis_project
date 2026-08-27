@@ -17,7 +17,6 @@ CREATE TABLE sales_data (
 );
 
 -- IMPORTANT: run the COPY command in the psql terminal, not as normal SQL in VS Code:
--- \copy sales_data FROM 'C:\Users\HP\Downloads\sales_analysis_dataset.csv' WITH (FORMAT csv, HEADER true);
 
 SELECT COUNT(*) AS total_orders FROM sales_data;
 SELECT ROUND(SUM(sales),2) AS total_sales FROM sales_data;
